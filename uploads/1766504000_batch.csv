@@ -1,0 +1,6 @@
+annual_income,debt_to_income_ratio,credit_score,loan_amount,interest_rate,gender,marital_status,education_level,employment_status,loan_purpose,grade_subgrade
+85000,0.25,750,15000,8.5,Male,Married,Bachelor's,Employed,Home,A1
+30000,0.65,580,25000,18.5,Female,Single,High School,Unemployed,Personal,D3
+55000,0.40,680,18000,12.0,Female,Married,Master's,Self-employed,Education,B2
+40000,0.35,620,12000,10.0,Male,Single,Bachelor's,Employed,Auto,B1
+90000,0.20,780,20000,7.5,Female,Married,PhD,Employed,Business,A2
